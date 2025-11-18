@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- fill color -->
+    <solid android:color="#4C8BFF" />
+
+    <!-- rounded corners -->
+    <corners android:radius="12dp" />
+
+    <!-- optional stroke -->
+    <stroke
+        android:width="0.5dp"
+        android:color="#3a6fe6" />
+
+    <!-- optional padding (won't affect Button's content padding) -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp" />
+</shape>
